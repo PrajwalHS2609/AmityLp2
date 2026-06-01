@@ -92,9 +92,24 @@ const HomeHeroSection = () => {
               <h2>Connect With Our Experts</h2>
 
               <form className="heroForm" onSubmit={onSubmit}>
-                <input name="Name" type="text" placeholder="Enter Name" />
-                <input name="Email" type="email" placeholder="Enter Email" />
-                <input name="Phone No" type="tel" placeholder="Enter Mobile Number*" />
+                <input
+                  name="Name"
+                  type="text"
+                  placeholder="Enter Name"
+                  required
+                />
+                <input
+                  name="Email"
+                  type="email"
+                  placeholder="Enter Email"
+                  required
+                />
+                <input
+                  name="Phone No"
+                  type="tel"
+                  placeholder="Enter Mobile Number*"
+                  required
+                />
                 <select name="course" id="" required>
                   <option value="">Select Course</option>
                   <option value="Finance and Accounting Management">
@@ -198,8 +213,12 @@ const HomeHeroSection = () => {
             <form className="heroForm" onSubmit={onSubmit}>
               <input name="Name" type="text" placeholder="Enter Name" />
               <input name="Email" type="email" placeholder="Enter Email" />
-              <input name="Phone No" type="tel" placeholder="Enter Mobile Number*" />
-              <select  name="course" id="" required>
+              <input
+                name="Phone No"
+                type="tel"
+                placeholder="Enter Mobile Number*"
+              />
+              <select name="course" id="" required>
                 <option value="">Select Course</option>
                 <option value="Finance and Accounting Management">
                   Finance and Accounting Management
